@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For residue zero and block index zero the factorial weight is one. For the largest residue the index still belongs to the same finite family, and each column weight is nonzero.",
+      "clause": "weighted-block-domain",
+      "conclusion": "Under the fiber-product description, the valid tuples yield exactly the exponential matrices in the source. Entries across different residues are zero and within each residue the stated weighted coefficient gives the entry.",
+      "definitions": "The symbol model has a common formal substitution and a family of formal multiplier series. The factor for each matrix entry is the row factorial divided by the column factorial.",
+      "dependencies": "He gives the coefficient formula in Definition 2.1 and the common substitution and residue weights in Proposition 4.1 and Theorem 4.2.",
+      "hypotheses": "The field is the complex numbers. The substitution has zero constant term and nonzero linear term, and each multiplier has nonzero constant term.",
+      "nonvacuity": "For every allowed residue count, the substitution given by the indeterminate and all multipliers equal to one yield the identity matrix.",
+      "quantifiers": "The residue count ranges over every natural number at least two. For each count there is one substitution and a multiplier for every residue from zero through one less than the count.",
+      "scope_and_credit": "The weighted domain is He’s construction for exponential multiple arrays and identifies the exact group used in the opening classification question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In degree zero the truncated sum consists of the constant term alone. For the identity substitution and identity multipliers the product law gives the original symbol tuple.",
+      "clause": "symbol-multiplication",
+      "conclusion": "The coefficient sum through the output degree computes ordinary formal composition. The resulting substitution and multipliers agree with multiplying the weighted arrays in their given order.",
+      "definitions": "The left substitution is inserted into the right substitution and each right multiplier. The new multiplier in each block also contains that block’s left multiplier.",
+      "dependencies": "The product follows from Proposition 2.2, equation four, and the weighted fiber product of Theorem 4.2. The frozen definitions expand composition by coefficients.",
+      "hypotheses": "The left substitution has zero constant term, which makes its jth power have zero coefficient in degrees below j. The common substitution and the nonzero unit data hold for the inputs.",
+      "nonvacuity": "Taking valid symbols with all multiplier series equal to one realizes the substitution group. Taking the substitution equal to the indeterminate realizes independent multiplier products.",
+      "quantifiers": "The product uses two valid symbol tuples with the same residue count. The output has a shared substitution and a separate multiplier product for every residue.",
+      "scope_and_credit": "The multiplication convention belongs to He’s group description. It is the law used for both the powers and the conjugator equation in this classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity class has the tuple of all ones. The first diagonal entry of each block gives the corresponding constant, and the ratio of the next entry to the first recovers the common slope.",
+      "clause": "unique-diagonal-classification",
+      "conclusion": "A tuple of complex roots of unity gives a conjugate diagonal representative, with its block entry equal to the residue constant times the common slope to the block index power. Existence and uniqueness are both required.",
+      "definitions": "Finite order means that a positive power gives the identity. A valid conjugator satisfies the intertwining equation in the same group. The diagonal symbols are a scalar times the indeterminate and constant multipliers.",
+      "dependencies": "The paper’s weighted-block isomorphism transports conjugation. Trureturing gives the unique diagonal parameter function and the diagonal entry formula for the raw matrix group.",
+      "hypotheses": "The tuple represents an element of the complex group and has a positive power equal to the identity. A valid conjugator is invertible under the common group law.",
+      "nonvacuity": "Each residue count has at least the identity class. A nontrivial example has common slope minus one and all multiplier constants one, giving a diagonal class of order two.",
+      "quantifiers": "For every residue count at least two and every valid finite-order tuple, there exists exactly one parameter function with a slot for the common slope and one slot per residue.",
+      "scope_and_credit": "He posed the opening classification clause of Question 6.2. Trureturing supplied the formal diagonal classification. The two other requests concern compression classes and finite embeddings.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-ones tuple gives order one. Repeated roots and roots of different orders are permitted, and a single coordinate without finite order rules out finite order for the array.",
+      "clause": "diagonal-finite-order-criterion",
+      "conclusion": "A positive identity power of the array forces every parameter to have a positive identity power. Conversely, a common positive multiple of the finite set of coordinate orders gives an identity power of the array.",
+      "definitions": "The diagonal has a scalar substitution and one constant multiplier per residue. Finite order of each complex unit means that some positive power is one, which is the root-of-unity condition.",
+      "dependencies": "The fixed Trureturing theorem gives the equivalence for the diagonal element. The weighted-block representation preserves the identity and all positive powers.",
+      "hypotheses": "Each coordinate is nonzero because it is a complex unit. The order condition is tested on the whole diagonal array with the same group identity and product.",
+      "nonvacuity": "The all-ones tuple and nontrivial roots of unity satisfy the criterion. A complex unit equal to two gives an example for which no positive power is one.",
+      "quantifiers": "For every residue count at least two, quantify over all functions from the slope slot and residue slots to the multiplicative group of nonzero complex numbers.",
+      "scope_and_credit": "The criterion supplies exactly the diagonal representatives needed to answer He’s opening classification request. Its formal proof is credited to Trureturing.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3331c1f821882c3ce1fa238d40de2bd18f60d7d44803a2f8b0c9029ec2f08d4d",
+  "repository": "lean4human/L4H-20261213-201803-C447-ExponentialMultipleRiordanFiniteOrderConjugacy",
+  "reviewer_operation": "site-review-Qd4rTLSsm0YvjFgkBi7wXMfNK6bo4g2x192gZA9c1_I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The opening clause of Question 6.2 asks for the classification over the complex numbers. The weighted-block domain and product identify its group. The frozen Lean target gives a diagonal representative for every finite-order class, makes the parameter tuple unique, and realizes exactly the tuples of roots of unity by the two directions of the diagonal criterion. The following source clauses independently ask about compression classes and finite-group embeddings.",
+  "source_digest": "59f1fcbe4197c5c03d3efa40f92c8641970b1146183cbc513d9571b0f9a95172",
+  "target_id": "proposition"
+}
