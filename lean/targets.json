@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "6e341619bb0733ec2b5894145eba815e03f3ccd5d58582b72ec26a0f2e1f5667",
-      "source": {
-        "revision": "8d8e2fbac839a3756fbc62d36fb2752dd7957ddc",
-        "path": "README.md",
-        "sha256": "59f1fcbe4197c5c03d3efa40f92c8641970b1146183cbc513d9571b0f9a95172",
-        "authors": [
-          "Tian-Xiao He"
-        ],
-        "locator": "Page 27, Section 6, Question 6.2, opening classification clause.",
-        "prior_credit": "Tian-Xiao He posed the classification question and established the fiber-product description and finite-power criterion. The Trureturing contributors formalized the diagonal conjugacy classification and the finite-order criterion for the diagonal parameters."
-      },
       "reading": {
         "en": {
           "statement": "Classify the conjugacy classes of finite-order elements of $\\mathrm{EMR}_{\\ell}$. Prove that each such class contains a unique diagonal representative with entry $c_r\\omega^n$ at index $\\ell n+r$, specified by a unique tuple $(\\omega,c_0,\\ldots,c_{\\ell-1})$ of complex roots of unity. Prove also that a diagonal array of this form with nonzero complex parameters has finite order if and only if every parameter is a root of unity.",
@@ -35,7 +23,43 @@
           "title": "指数多重 Riordan 群的有限阶共轭类分类",
           "value": "共同代换的一次项系数和每个剩余类的乘子常数给出具体的对角代表，并确定全部有限阶共轭类。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The least residue count is two and order one is allowed. Each block includes row zero and column zero. Nonzero diagonal parameters may repeat and need not have a common exact order.",
+        "correspondence": {
+          "conclusion": "The target proves existence and uniqueness of a diagonal representative given by a root-of-unity parameter tuple. It also proves both directions of the order criterion for all tuples of nonzero complex parameters.",
+          "correspondence": "The first symbol slot is the common substitution. The zeroth parameter is its diagonal slope and each successor slot is the constant in one residue. In a diagonal block the weight ratio is one, giving the stated diagonal entry.",
+          "definitions": "The formal tuples use one substitution and a multiplier for every residue. He’s Proposition 4.1 and Theorem 4.2 identify these tuples with weighted residue blocks whose weights are the factorials of the original matrix indices.",
+          "hypotheses": "Take at least two residue classes over the complex numbers. An array has an invertible substitution and nonzero multiplier constants. Its finite order is witnessed by a positive identity power.",
+          "reviewer": "site-review-Qd4rTLSsm0YvjFgkBi7wXMfNK6bo4g2x192gZA9c1_I",
+          "scope": "The opening classification request is an independently stated part of Question 6.2. The subsequent compression-class comparison and finite-group embedding question have distinct source clauses.",
+          "source_statement": "On page 27 in Question 6.2, Tian-Xiao He asks for the conjugacy classes of finite-order elements of the exponential multiple Riordan group over the complex numbers. The frozen statement answers that opening request by specifying representatives."
+        },
+        "dependencies": "The paper supplies weighted blocks, the product and the positive-power criterion. The registered Trureturing theorem applies to the resulting raw matrix group and gives the normal form and its parameter criterion.",
+        "domains": "The field is complex, the number of residues is an arbitrary natural number at least two, and the residue indices start at zero. The class representatives have one slope slot followed by one slot per residue.",
+        "evidence": {
+          "audit_sha256": "7012f51d854038960291b5c8fc715908d8f72663dfeb7fedf66af933d2de75de",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3331c1f821882c3ce1fa238d40de2bd18f60d7d44803a2f8b0c9029ec2f08d4d"
+        },
+        "nonvacuity": "The symbol family contains the identity for every allowed residue count. It also contains diagonal symbols with common slope minus one and all multiplier constants one, so classes of order greater than one occur.",
+        "preparer": "site-publication-8d8e2fbac839a3756fbc62d36fb2752dd7957ddc",
+        "reviewer": "site-review-Qd4rTLSsm0YvjFgkBi7wXMfNK6bo4g2x192gZA9c1_I",
+        "source_sha256": "59f1fcbe4197c5c03d3efa40f92c8641970b1146183cbc513d9571b0f9a95172",
+        "target_digest": "6e341619bb0733ec2b5894145eba815e03f3ccd5d58582b72ec26a0f2e1f5667"
+      },
+      "source": {
+        "authors": [
+          "Tian-Xiao He"
+        ],
+        "locator": "Page 27, Section 6, Question 6.2, opening classification clause.",
+        "path": "README.md",
+        "prior_credit": "Tian-Xiao He posed the classification question and established the fiber-product description and finite-power criterion. The Trureturing contributors formalized the diagonal conjugacy classification and the finite-order criterion for the diagonal parameters.",
+        "revision": "8d8e2fbac839a3756fbc62d36fb2752dd7957ddc",
+        "sha256": "59f1fcbe4197c5c03d3efa40f92c8641970b1146183cbc513d9571b0f9a95172"
+      },
+      "state": "ready",
+      "target_digest": "6e341619bb0733ec2b5894145eba815e03f3ccd5d58582b72ec26a0f2e1f5667"
     }
   }
 }
