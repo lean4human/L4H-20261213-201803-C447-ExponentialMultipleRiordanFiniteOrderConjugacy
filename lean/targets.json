@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-201803-C447-ExponentialMultipleRiordanFiniteOrderConjugacy",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6e341619bb0733ec2b5894145eba815e03f3ccd5d58582b72ec26a0f2e1f5667",
+      "source": {
+        "revision": "8d8e2fbac839a3756fbc62d36fb2752dd7957ddc",
+        "path": "README.md",
+        "sha256": "59f1fcbe4197c5c03d3efa40f92c8641970b1146183cbc513d9571b0f9a95172",
+        "authors": [
+          "Tian-Xiao He"
+        ],
+        "locator": "Page 27, Section 6, Question 6.2, opening classification clause.",
+        "prior_credit": "Tian-Xiao He posed the classification question and established the fiber-product description and finite-power criterion. The Trureturing contributors formalized the diagonal conjugacy classification and the finite-order criterion for the diagonal parameters."
+      },
+      "reading": {
+        "en": {
+          "statement": "Classify the conjugacy classes of finite-order elements of $\\mathrm{EMR}_{\\ell}$. Prove that each such class contains a unique diagonal representative with entry $c_r\\omega^n$ at index $\\ell n+r$, specified by a unique tuple $(\\omega,c_0,\\ldots,c_{\\ell-1})$ of complex roots of unity. Prove also that a diagonal array of this form with nonzero complex parameters has finite order if and only if every parameter is a root of unity.",
+          "title": "Finite-order conjugacy classes in exponential multiple Riordan groups",
+          "value": "A shared substitution slope and one multiplier constant per residue give explicit representatives and determine all finite-order conjugacy classes."
+        },
+        "zh": {
+          "statement": "对 $\\mathrm{EMR}_{\\ell}$ 的有限阶元素作共轭分类。证明每个这样的共轭类恰有一个对角代表，其在指标 $\\ell n+r$ 处的对角元为 $c_r\\omega^n$，由唯一的复单位根元组 $(\\omega,c_0,\\ldots,c_{\\ell-1})$ 确定。再证明，对任意非零复参数，由此式给出的对角阵具有有限阶，当且仅当每个参数都是单位根。",
+          "title": "指数多重 Riordan 群的有限阶共轭类分类",
+          "value": "共同代换的一次项系数和每个剩余类的乘子常数给出具体的对角代表，并确定全部有限阶共轭类。"
+        }
+      }
+    }
+  }
 }
